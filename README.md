@@ -37,8 +37,4 @@ pip install pandas numpy scikit-learn matplotlib seaborn
 python app.py
 ```
 
-## Example
 
-```python
-
-```
